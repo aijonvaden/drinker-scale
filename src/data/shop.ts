@@ -6329,5 +6329,13 @@ export const LEGEND_SHOP: Record<string, ShopItem[]> = {
       url: "https://link.amazon/B0ftS16ga",
       note: "Hand-painted Mexican shot glasses, for the tequila.",
     },
+    {
+      id: "kahlo-perfume-1",
+      title: "Frida Kahlo Red Eau de Toilette Spray for Women: Warm Floral Scent with Rose, Grapefruit, Jasmine, Vanilla",
+      type: "collectible",
+      price: '',
+      url: "https://link.amazon/B022txjIf",
+      note: "A warm floral scent. By one account she kept tequila in perfume bottles.",
+    },
   ],
 }
